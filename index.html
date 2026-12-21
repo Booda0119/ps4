@@ -22,6 +22,8 @@
             display: flex;
             flex-direction: column;
             align-items: center;
+            justify-content: center;
+            text-align: center;
         }
 
         h1 {
@@ -50,24 +52,11 @@
     <h1>AJZA ALHASB JAILBREAK</h1>
     <h1>(5.05 → 14.02)</h1>
     <h1>📱 0558028009 📱</h1>
-    <h1>Please wait ... <span id="timer">5</span>s</h1>
+    <h1>Please wait ...</h1>
 
     <div class="loader"></div>
 
     <script>
-        let timeLeft = 5;
-        const timerElement = document.getElementById("timer");
-
-        const countdown = setInterval(function () {
-            timeLeft--;
-            if (timerElement) {
-                timerElement.innerText = timeLeft;
-            }
-            if (timeLeft <= 0) {
-                clearInterval(countdown);
-            }
-        }, 1000);
-
         function processDevice() {
             const audio = document.getElementById('bg-music');
             if (audio) {
@@ -84,11 +73,11 @@
                     if (firmware >= 5.05 && firmware <= 8.52) {
                         setTimeout(function () {
                             window.location.href = "https://booda0119.github.io/1/index.html";
-                        }, 5000);
+                        }, 2000);
                     } else if (firmware >= 9.00 && firmware <= 14.02) {
                         setTimeout(function () {
                             window.location.href = "https://booda0119.github.io/2/index.html";
-                        }, 5000);
+                        }, 2000);
                     }
                 }
             }
